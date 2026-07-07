@@ -1,17 +1,26 @@
-Hi 👋 My name is Herbert Nikolajewski
-=====================================
+# Hi 👋 I'm Herbert Nikolajewski
 
-Full-Stack Developer | TypeScript, React & Cloud Infrastructure
----------------------------------------------------------------
+## Software Engineer · DevOps & Cloud Infrastructure
 
-I am a proven full-stack developer based in **Regensburg, Germany**, specializing in **TypeScript, React, Node.js, and Kubernetes** to build and deploy scalable applications.
+Full-stack developer with a DevOps focus, building reliable systems and the applications that run on them.
+I specialize in **TypeScript, React, Node.js, Kubernetes, Docker, Terraform, and Ansible**.
 
-🚀 **Current Focus:** I am currently driving digital transformation at **Allgeier Public**, improving system stability and team productivity through Docker and Kubernetes orchestration.
+---
 
-👨‍🏫 **Background:** With a passion for mentoring, I previously trained over 100 students in MERN stack development as a Virtual Lecturer.
+### 🔭 Current Focus
 
-* 🌍  I'm based in Regensburg, Germany
-* ✉️  Contact me at: [herby.nik@googlemail.com](mailto:herby.nik@googlemail.com)
+Actively seeking new opportunities in **DevOps, Platform Engineering, or Full-Stack Development** — remote or hybrid preferred, based in Regensburg, Germany.
+
+---
+
+### 🏗️ Recent Experience
+
+- **DevOps Engineer @ heycare** — Infrastructure-as-Code with Terraform & Ansible on Hetzner, self-hosted Keycloak PoC, full-stack auth-service integration (Feb–Jun 2026)
+- **Full-Stack Developer @ Allgeier Public** — Internal apps for Bavarian authorities, CSS refactoring, Docker-Compose standardization, Kubernetes orchestration (Aug 2024–Jan 2026)
+- **DevOps @ Seibel GmbH** — Migrated legacy K8s cluster (DigitalOcean → Hetzner), cut infrastructure costs from **€1,500+/month to <€100/month**, manage 200+ client websites across K8s and 7+ standalone servers (since Oct 2022)
+- **Full-Stack Lecturer @ DCI** — Trained 100+ students in MERN stack development, 95% project completion rate (Oct 2022–Jul 2024)
+
+---
 
 ### 🛠 Skills & Tech Stack
 
@@ -45,5 +54,11 @@ I am a proven full-stack developer based in **Regensburg, Germany**, specializin
 <a href="https://www.github.com/herbertnikolajewskidci" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> 
 <a href="https://www.linkedin.com/in/herbert-nikolajewski/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
 </p>
+
+### 📫 Contact
+
+- **Email:** herby.nik@googlemail.com
+- **LinkedIn:** [linkedin.com/in/herbert-nikolajewski](https://linkedin.com/in/herbert-nikolajewski)
+- **Location:** Regensburg, Germany · Open to Remote / Hybrid
 
 ![](https://komarev.com/ghpvc/?username=herbertnikolajewskidci&color=blue)
